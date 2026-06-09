@@ -28,21 +28,9 @@ Multi-user task and pipeline tracker with nested Gantt views, bi-directional CRM
 n8n workflow system that pulls leads from CRM, pushes them into a calling campaign tool, writes call outcomes back to the CRM, and triggers branching email sequences based on disposition. The only manual steps are the call itself and outcome logging — every system-to-system handoff, including follow-up cadences, is automated.
 `n8n` · `HubSpot API` · `Webhooks` · `Email automation`
 
-### Interactive product use case showcase
-React-based showcase with animated data-flow visualizations, draggable component blocks, and a dual non-overlapping color system separating tools from use cases. Built from a hand-drawn sketch into a customer-facing demo deployed to production.
-`React` · `Vite` · `Tailwind` · `Framer Motion`
-
-### Multi-LLM sales assistant agent
-On-prem AI agent configured with Claude and Gemini for prospect research, outreach drafting, and CRM updates. Connected to messaging platforms for in-pocket access during field travel. Encodes product knowledge and prospect workflows in a structured agent definition file.
-`Claude API` · `Gemini API` · `WSL2 / Linux` · `WhatsApp API`
-
 ### Per-lead attribution short-link system
 Custom short-link infrastructure on a branded subdomain, with unique URLs per outreach contact for click-level attribution. Integrated with the GTM dashboard for end-to-end tracking from cold outreach to opportunity.
 `Dub.co` · `Custom DNS` · `Next.js`
-
-### Competitive intelligence framework
-A structured five-tier competitor analysis matrix covering direct competitors, incumbents, horizontal platforms, vertical specialists, and DIY alternatives — built as a living document that drives positioning, battle cards, and sales conversations.
-`Research` · `Positioning` · `Frameworks`
 
 ---
 
