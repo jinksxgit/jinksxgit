@@ -32,6 +32,14 @@ n8n workflow system that pulls leads from CRM, pushes them into a calling campai
 Custom short-link infrastructure on a branded subdomain, with unique URLs per outreach contact for click-level attribution. Integrated with the GTM dashboard for end-to-end tracking from cold outreach to opportunity.
 `Dub.co` · `Custom DNS` · `Next.js`
 
+### Expo field kit
+Mobile-first dashboard for working a trade show floor. It loads all 591 exhibitors, with search, AI-powered exhibitor matching, a hall/block map, and a top-20 target shortlist. Each rep signs in to their own account, and their meeting notes, statuses, favourites and booth photos sync across devices, so notes taken on a phone at the booth are on the laptop that evening. It started as a static page and grew into a multi-user app.
+`Next.js` · `TypeScript` · `Tailwind` · `Claude API` · `Google Sheets API` · `JWT auth` · `Resend` · `Vercel`
+
+### Event Radar
+Event research tool for finding and qualifying industry events, trade shows and conferences worth attending, exhibiting at or prospecting from. Event details are resolved and normalised across time zones, so the team can plan a global events calendar in one place. In active development since March 2026.
+`Vite` · `JavaScript` · `Vercel serverless functions`
+
 ---
 
 ## How I work
@@ -52,7 +60,7 @@ If a tool gets used by my team for more than a quarter, it gets refactored, docu
 
 ## Tech I reach for
 
-`Next.js` · `React` · `TypeScript` · `Node.js` · `Python` · `Tailwind` · `Vercel` · `Claude API` · `Gemini API` · `OpenAI API` · `HubSpot API` · `n8n` · `WSL2 / Linux`
+`Next.js` · `React` · `Vite` · `TypeScript` · `Node.js` · `Python` · `Tailwind` · `Vercel` · `Claude API` · `Gemini API` · `OpenAI API` · `HubSpot API` · `n8n` · `WSL2 / Linux`
 
 ---
 
